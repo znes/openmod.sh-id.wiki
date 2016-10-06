@@ -1,6 +1,6 @@
 [1] https://github.com/icons8/welovesvg
 https://icons8.com/welovesvg
-Open Source
+Open Source - Basics vorhanden, flexibler Generator, Windrad und BHKW schwierig
 
 [2] https://github.com/iconic/open-iconic/tree/master/svg
 vereinzelte energiebezogene Icons: z.B. Batterie, Strom
